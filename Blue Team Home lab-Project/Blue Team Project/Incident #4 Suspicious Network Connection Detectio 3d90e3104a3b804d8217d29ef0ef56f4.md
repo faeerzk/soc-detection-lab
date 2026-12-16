@@ -6,8 +6,6 @@ Role: Security Analyst (Simulation)
 
 Status: 🟡 In Progress
 
-GitHub Repository: https://github.com/daemons33k/daemons33k
-
 ## Lab Architecture & Topology
 
 This project simulates an enterprise Windows endpoint monitored by a centralized **Security Information and Event Management (SIEM)** platform.
