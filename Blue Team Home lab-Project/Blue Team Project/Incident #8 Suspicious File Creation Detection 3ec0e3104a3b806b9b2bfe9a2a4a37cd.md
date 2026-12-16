@@ -6,7 +6,6 @@ Role: Security Analyst (Simulation)
 
 Status: 🟢 **Completed**
 
-GitHub Repository: https://github.com/daemons33k/daemons33k
 
 **Case Study:** Detecting a suspicious executable created on the endpoint
 
