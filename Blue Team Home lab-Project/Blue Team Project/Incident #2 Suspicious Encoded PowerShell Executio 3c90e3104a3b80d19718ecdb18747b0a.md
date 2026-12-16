@@ -3,7 +3,6 @@
 **Date:** Aug. 28, 2026
 **Role:** Security Analyst (Simulation)
 **Status:** 🟢 Completed
-**GitHub Repository:** https://github.com/daemons33k/daemons33k
 
 ### Scenario
 
