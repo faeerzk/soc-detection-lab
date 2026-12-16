@@ -1,6 +1,5 @@
 # When to check Windows Security Logs When to check Sysmon Logs
 
-**GitHub Repository:** https://github.com/daemons33k/daemons33k
 
 ## Check Windows Security Logs for "Who and What" (Access & Auth)
 
